@@ -1,0 +1,32 @@
+@media (max-width: 786px) {
+    .container {
+        width: 100%;
+    }
+    #nav {
+        padding: 15px 30px;
+    }
+    #nav .menu {
+        display: none;
+    }
+    #nav .authentication{
+        display: none;
+    }
+    #nav .mobile_menu{
+        display: block;
+    }
+    #banner .contains{
+    width: 100%;
+    }
+
+    #banner .image{
+    width: 100%;
+    }
+
+    #banner{
+        padding: 40px 20px;
+    }
+    #banner h1{
+        font-size: 35px;
+    }
+
+}
